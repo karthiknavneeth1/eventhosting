@@ -1,0 +1,54 @@
+<div style="font-family: Arial, sans-serif; max-width:600px; margin:auto; border:1px solid #e8e8e8; border-radius:10px; background:#fff; color:#333;">
+
+  <!-- HEADER -->
+  <div style="padding:20px 24px; border-bottom:1px solid #eee;">
+    <h2 style="margin:0; font-size:22px; color:#1a73e8;">Payment Pending – KRIVVAS ’26</h2>
+    <p style="margin:6px 0 0; font-size:14px; color:#666;">
+      Action required to confirm your registration
+    </p>
+  </div>
+
+  <!-- CONTENT -->
+  <div style="padding:22px 24px; font-size:15px; line-height:1.6;">
+
+    <p style="margin-top:0;">Hello,</p>
+
+    <p>
+      We noticed that your registration for <strong>EVENT TITLE</strong>  is currently incomplete because the payment has not yet been received.
+    </p>
+
+    <p>
+      To confirm your participation and secure your slot, please complete your payment at your earliest convenience.
+    </p>
+
+    <p>
+      You can continue your payment using the link below:
+    </p>
+
+    <p style="margin:0;">
+      <a href="https://sonatech.ac.in/krivvas26/dashboard"
+         style="color:#1a73e8; text-decoration:none;">
+         Complete Payment
+      </a>
+    </p>
+
+    <p style="margin-top:18px;">
+      If you have already completed the payment, please ignore this message.  
+      Payments may take a few minutes to reflect in the system.
+    </p>
+
+    <p style="margin-bottom:0;">
+      Regards,<br>
+      <strong>KRIVVAS ’26 Team</strong>
+    </p>
+ <p style="margin-top:18px;">
+      For any queries contact : +91 86105 87389
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="padding:14px 24px; border-top:1px solid #eee; font-size:12px; color:#888;">
+    This is an automated payment reminder from KRIVVAS ’26.
+  </div>
+
+</div>

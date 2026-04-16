@@ -1,14 +1,20 @@
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
+# KRIVVAS 26 Event Hub Robots file
+# For more information about robots.txt, see http://www.robotstxt.org/
 
 User-agent: *
 Allow: /
+Allow: /events
+Allow: /gallery
+
+# Disallow private and administrative areas
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /login
+Disallow: /register
+Disallow: /payment/
+
+# Disallow server uploads to protect sensitive data (transaction proofs, etc.)
+Disallow: /server/uploads/
+
+# Sitemaps
+Sitemap: https://sonatech.ac.in/krivvas26/sitemap.xml

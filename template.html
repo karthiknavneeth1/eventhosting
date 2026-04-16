@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en" style="margin:0;padding:0;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AutoCare24 | Premium Detailing</title>
+  <style>
+    body {
+      margin:0;
+      padding:0;
+      background-color:#070707;
+      font-family:Arial,Helvetica,sans-serif;
+      -webkit-font-smoothing:antialiased;
+    }
+    table {
+      border-collapse:collapse;
+    }
+    img {
+      border:0;
+      display:block;
+    }
+    a {
+      text-decoration:none;
+    }
+    .wrapper {
+      width:100%;
+      background:
+        radial-gradient(circle at top, rgba(242,194,122,0.08), transparent 35%),
+        linear-gradient(180deg,#060606,#0c0c0c);
+    }
+    .main {
+      width:100%;
+      max-width:680px;
+      margin:0 auto;
+      background-color:#111111;
+      color:#f5f0e7;
+      box-shadow:0 24px 60px rgba(0,0,0,0.45);
+    }
+    .offer-bar {
+      background:linear-gradient(90deg,#f2c27a,#d79246,#f2c27a);
+      color:#1b1209;
+      text-align:center;
+      padding:12px 14px;
+      font-size:12px;
+      line-height:1.6;
+      font-weight:bold;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .offer-code {
+      display:inline-block;
+      margin:0 6px;
+      padding:5px 12px;
+      border-radius:999px;
+      background-color:#111111;
+      color:#f9efdf;
+      letter-spacing:2px;
+    }
+    .header {
+      background:#050505;
+      padding:22px 26px;
+      border-bottom:1px solid #1f1f1f;
+    }
+    .brand-title {
+      font-size:20px;
+      line-height:1.2;
+      letter-spacing:1px;
+      color:#ffffff;
+      font-weight:bold;
+      text-transform:uppercase;
+    }
+    .brand-sub {
+      font-size:11px;
+      line-height:1.7;
+      color:#bfa98d;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+    .hero {
+      background:#111111 url('https://autocare24.in/assets/banner.jpg') center/cover no-repeat;
+      padding:44px 34px 40px;
+      position:relative;
+    }
+    .hero-overlay {
+      position:absolute;
+      inset:0;
+      background:linear-gradient(135deg,rgba(0,0,0,0.86),rgba(215,146,70,0.14));
+    }
+    .hero-inner {
+      position:relative;
+      z-index:2;
+    }
+    .hero-kicker {
+      font-size:11px;
+      line-height:1.6;
+      letter-spacing:4px;
+      text-transform:uppercase;
+      color:#f2c27a;
+      margin-bottom:10px;
+    }
+    .hero-title {
+      margin:0 0 12px;
+      font-size:34px;
+      line-height:1.15;
+      color:#fff8ef;
+      font-weight:bold;
+    }
+    .hero-copy {
+      margin:0 0 18px;
+      font-size:15px;
+      line-height:1.75;
+      color:#e8dccb;
+      max-width:470px;
+    }
+    .hero-tag {
+      display:inline-block;
+      margin:0 8px 10px 0;
+      padding:8px 13px;
+      border-radius:999px;
+      background-color:rgba(255,255,255,0.06);
+      border:1px solid rgba(242,194,122,0.35);
+      color:#fff0dc;
+      font-size:11px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .primary-btn {
+      display:inline-block;
+      padding:13px 26px;
+      background:linear-gradient(135deg,#f2c27a,#d79246);
+      color:#121212;
+      font-size:13px;
+      font-weight:bold;
+      letter-spacing:1px;
+      text-transform:uppercase;
+      border-radius:999px;
+    }
+    .secondary-btn {
+      display:inline-block;
+      padding:13px 24px;
+      border:1px solid #f2c27a;
+      color:#fff1dc;
+      font-size:13px;
+      font-weight:bold;
+      letter-spacing:1px;
+      text-transform:uppercase;
+      border-radius:999px;
+    }
+    .coupon-card {
+      margin-top:22px;
+      border-radius:18px;
+      background:linear-gradient(135deg,#191510,#302012);
+      border:1px solid rgba(242,194,122,0.25);
+      padding:18px;
+      box-shadow:0 18px 40px rgba(0,0,0,0.32);
+    }
+    .coupon-label {
+      font-size:11px;
+      line-height:1.6;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      color:#f2c27a;
+      margin-bottom:5px;
+    }
+    .coupon-title {
+      font-size:19px;
+      line-height:1.4;
+      color:#ffffff;
+      font-weight:bold;
+      margin-bottom:5px;
+    }
+    .coupon-copy {
+      font-size:12px;
+      line-height:1.7;
+      color:#d8c9b5;
+      margin-bottom:12px;
+    }
+    .coupon-pill {
+      display:inline-block;
+      padding:10px 16px;
+      border-radius:999px;
+      background:#111111;
+      border:1px dashed rgba(242,194,122,0.7);
+      color:#fff8ef;
+      font-size:13px;
+      font-weight:bold;
+      letter-spacing:2px;
+      text-transform:uppercase;
+    }
+    .section {
+      padding:30px 28px 20px;
+    }
+    .section-title {
+      margin:0 0 8px;
+      font-size:24px;
+      line-height:1.3;
+      color:#fff6eb;
+      font-weight:bold;
+    }
+    .section-copy {
+      margin:0 0 18px;
+      font-size:14px;
+      line-height:1.8;
+      color:#d4c3ad;
+    }
+    .stats {
+      padding:18px 18px 8px;
+      background:linear-gradient(180deg,#171717,#101010);
+      border-top:1px solid #212121;
+      border-bottom:1px solid #212121;
+    }
+    .stat-box {
+      background:#141414;
+      border:1px solid #2d261e;
+      border-radius:16px;
+      padding:14px 8px;
+      text-align:center;
+    }
+    .stat-number {
+      font-size:24px;
+      line-height:1.2;
+      color:#fff1dc;
+      font-weight:bold;
+    }
+    .stat-label {
+      font-size:11px;
+      line-height:1.7;
+      color:#c7b293;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .card {
+      background:#171717;
+      border:1px solid #2b241d;
+      border-radius:16px;
+      padding:18px 16px;
+      height:100%;
+    }
+    .card-title {
+      margin:0 0 6px;
+      font-size:15px;
+      line-height:1.5;
+      color:#f2c27a;
+      font-weight:bold;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .card-text {
+      margin:0;
+      font-size:13px;
+      line-height:1.75;
+      color:#d6c7b4;
+    }
+    .plan-card {
+      background:linear-gradient(180deg,#1b1b1b,#131313);
+      border:1px solid #372c1f;
+      border-radius:18px;
+      padding:20px 20px 18px;
+    }
+    .plan-tag {
+      font-size:11px;
+      line-height:1.6;
+      letter-spacing:2px;
+      text-transform:uppercase;
+      color:#f2c27a;
+    }
+    .plan-price {
+      font-size:32px;
+      line-height:1.1;
+      color:#fff7ed;
+      font-weight:bold;
+      margin:8px 0 4px;
+    }
+    .plan-copy {
+      font-size:13px;
+      line-height:1.7;
+      color:#d2c0a8;
+      margin-bottom:10px;
+    }
+    .plan-item {
+      font-size:13px;
+      line-height:1.8;
+      color:#f0e5d7;
+    }
+    .coupon-mini {
+      display:inline-block;
+      margin:14px 0 12px;
+      padding:7px 12px;
+      border-radius:999px;
+      background:#111111;
+      border:1px solid #443320;
+      color:#e8c08a;
+      font-size:11px;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+    .strip {
+      background:linear-gradient(90deg,#f2c27a,#d79246,#b76e29);
+      color:#1b1209;
+      text-align:center;
+      padding:14px 18px;
+      font-size:13px;
+      line-height:1.6;
+      font-weight:bold;
+      letter-spacing:0.5px;
+      text-transform:uppercase;
+    }
+    .footer {
+      background:#050505;
+      padding:22px 26px 28px;
+      text-align:center;
+      color:#9e8f7d;
+      font-size:12px;
+      line-height:1.8;
+      border-top:1px solid #1a1a1a;
+    }
+    .footer a {
+      color:#f7ead6;
+    }
+    @media screen and (max-width:600px) {
+      .hero {
+        padding:32px 20px 30px;
+      }
+      .hero-title {
+        font-size:28px;
+      }
+      .section {
+        padding:24px 18px 16px;
+      }
+      .header {
+        padding:18px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <center class="wrapper">
+    <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+      <tr>
+        <td align="center" style="padding:18px 10px;">
+          <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="main">
+            <tr>
+              <td class="offer-bar">
+                Exclusive Offer: Use <span class="offer-code">AUTOCARE24</span> for 15% Off Premium Detailing
+              </td>
+            </tr>
+
+            <tr>
+              <td class="header">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td width="88" style="padding-right:12px;">
+                      <img src="https://www.autocare24.in/_next/image?url=%2Fcarcare_logo.png&w=384&q=75" width="74" alt="AutoCare24">
+                    </td>
+                    <td align="left" valign="middle">
+                      <div class="brand-title">AutoCare24 Detailing Studio</div>
+                      <div class="brand-sub">The Passion Towards Excellence | Salem</div>
+                    </td>
+                    <td align="right" valign="middle" style="font-size:11px;line-height:1.7;color:#827666;white-space:nowrap;">
+                      Since 2025<br>
+                      Salem
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="hero" background="https://autocare24.in/assets/banner.jpg">
+                <div class="hero-overlay"></div>
+                <div class="hero-inner">
+                  <div class="hero-kicker">Elevate Your Ride</div>
+                  <h1 class="hero-title">Experience the Extraordinary.</h1>
+                  <p class="hero-copy">AutoCare24 brings premium detailing, advanced ceramic protection, graphene coating, and luxury-grade finish care together in one high-impact studio experience.</p>
+
+                  <div style="margin-bottom:12px;">
+                    <span class="hero-tag">Graphene Coating</span>
+                    <span class="hero-tag">Ceramic Shield</span>
+                    <span class="hero-tag">Luxury Detailing</span>
+                  </div>
+
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td style="padding:0 10px 10px 0;">
+                        <a href="https://autocare24.in/contact" target="_blank" class="primary-btn">Book Your Slot</a>
+                      </td>
+                      <td style="padding:0 0 10px 0;">
+                        <a href="https://autocare24.in/services" target="_blank" class="secondary-btn">Explore Services</a>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <div class="coupon-card">
+                    <div class="coupon-label">Coupon Highlight</div>
+                    <div class="coupon-title">Unlock 15% Off Eligible Premium Packages</div>
+                    <div class="coupon-copy">Use this coupon while booking ceramic, graphene, or premium detailing services and turn the first touchpoint into a stronger conversion moment.</div>
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td valign="middle" style="padding:0 10px 10px 0;">
+                          <span class="coupon-pill">AUTOCARE24</span>
+                        </td>
+                        <td align="right" valign="middle" style="padding:0 0 10px 0;">
+                          <a href="https://autocare24.in/contact" target="_blank" style="font-size:12px;line-height:1.6;color:#f6d3a2;font-weight:bold;letter-spacing:1px;text-transform:uppercase;">Apply While Booking</a>
+                        </td>
+                      </tr>
+                    </table>
+                    <div style="font-size:10px;line-height:1.7;color:#ad9b86;">Valid on eligible premium detailing, ceramic, and graphene packages. Mention the code while confirming your booking.</div>
+                  </div>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="stats">
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td width="33.33%" style="padding:0 5px 10px 0;">
+                      <div class="stat-box">
+                        <div class="stat-number">9H+</div>
+                        <div class="stat-label">Surface Hardness</div>
+                      </div>
+                    </td>
+                    <td width="33.33%" style="padding:0 5px 10px 5px;">
+                      <div class="stat-box">
+                        <div class="stat-number">5+ Years</div>
+                        <div class="stat-label">Coating Protection</div>
+                      </div>
+                    </td>
+                    <td width="33.33%" style="padding:0 0 10px 5px;">
+                      <div class="stat-box">
+                        <div class="stat-number">On-Site</div>
+                        <div class="stat-label">Detailing Support</div>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="section">
+                <h2 class="section-title">Why Enthusiasts Choose AutoCare24</h2>
+                <p class="section-copy">Designed around the visual direction of the live site, this layout leans into high-contrast luxury styling while keeping the structure email-safe and conversion-focused.</p>
+
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td width="50%" valign="top" style="padding:0 6px 12px 0;">
+                      <div class="card">
+                        <div class="card-title">Ceramic Coating 9H</div>
+                        <p class="card-text">Deep gloss, durable UV defense, and water-repelling protection built to keep surfaces cleaner and richer for longer.</p>
+                      </div>
+                    </td>
+                    <td width="50%" valign="top" style="padding:0 0 12px 6px;">
+                      <div class="card">
+                        <div class="card-title">Graphene Technology</div>
+                        <p class="card-text">Next-generation surface protection with impressive slickness, heat resistance, and a stronger premium-finish story.</p>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td width="50%" valign="top" style="padding:0 6px 0 0;">
+                      <div class="card">
+                        <div class="card-title">Mechanical Works</div>
+                        <p class="card-text">A broader ownership-care proposition that goes beyond detailing and supports the all-in-one premium workshop image.</p>
+                      </div>
+                    </td>
+                    <td width="50%" valign="top" style="padding:0 0 0 6px;">
+                      <div class="card">
+                        <div class="card-title">Accessories</div>
+                        <p class="card-text">Add-ons and upgrades that round out the experience and make the presentation feel more complete and aspirational.</p>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="section" style="padding-top:10px;background-color:#0f0f0f;border-top:1px solid #1d1d1d;">
+                <h2 class="section-title">Choose the Perfect Care Plan</h2>
+                <p class="section-copy">The pricing cards now feel more premium and the coupon is integrated directly into the decision area instead of being hidden later in the email.</p>
+
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tr>
+                    <td style="padding-bottom:14px;">
+                      <div class="plan-card">
+                        <div class="plan-tag">Classic Care</div>
+                        <div class="plan-price">&#8377;5000</div>
+                        <div class="plan-copy">Essential detailing for regular maintenance and a cleaner everyday finish.</div>
+                        <div class="plan-item">Interior and exterior window cleaning</div>
+                        <div class="plan-item">Vent and dashboard cleaning</div>
+                        <div class="plan-item">Thorough interior vacuuming</div>
+                        <div class="plan-item">Professional grade detailing equipment</div>
+                        <div class="coupon-mini">Coupon Ready: AUTOCARE24</div><br>
+                        <a href="https://autocare24.in/contact" target="_blank" class="primary-btn">Get Started</a>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="plan-card" style="border-color:#4a3520;background:linear-gradient(180deg,#211b15,#141414);">
+                        <div class="plan-tag" style="color:#ffd39a;">Royal Care</div>
+                        <div class="plan-price">&#8377;10000</div>
+                        <div class="plan-copy">A more complete detailing package designed for deeper finish restoration and premium presentation.</div>
+                        <div class="plan-item">Full-body hand wash and contaminant removal</div>
+                        <div class="plan-item">Deep polishing for enhanced gloss</div>
+                        <div class="plan-item">Tyre and alloy wheel cleaning</div>
+                        <div class="plan-item">Interior leather conditioning and engine bay cleaning</div>
+                        <div class="coupon-mini" style="border-color:#5a3d1e;color:#ffd39a;">Use AUTOCARE24 at booking</div><br>
+                        <a href="https://autocare24.in/contact" target="_blank" class="secondary-btn">Reserve Royal Care</a>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="strip">
+                Top Offer: AUTOCARE24 Gives 15% Off on Eligible Premium Detailing Packages
+              </td>
+            </tr>
+
+            <tr>
+              <td class="section" style="padding-top:24px;">
+                <h2 class="section-title">Ready to Give Your Car Studio-Grade Care?</h2>
+                <p class="section-copy">The top coupon is repeated here so the customer sees it again at the action point, which improves recall and makes the CTA section more useful.</p>
+
+                <div style="margin:0 0 18px;padding:18px;background:linear-gradient(135deg,#17120d,#24180e);border:1px solid #3a2a1a;border-radius:18px;text-align:center;">
+                  <div style="font-size:11px;line-height:1.7;color:#d8a763;letter-spacing:2px;text-transform:uppercase;">Coupon Code</div>
+                  <div style="font-size:28px;line-height:1.2;color:#fff0db;font-weight:bold;letter-spacing:3px;margin:4px 0;">AUTOCARE24</div>
+                  <div style="font-size:12px;line-height:1.8;color:#cebca5;">Use this while booking to unlock 15% off on eligible premium packages.</div>
+                </div>
+
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td align="center" style="padding-bottom:10px;">
+                      <a href="tel:+917688800024" style="font-size:14px;line-height:1.6;color:#f2c27a;font-weight:bold;">Call: +91 76888 00024</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" style="padding-bottom:10px;">
+                      <a href="https://wa.me/917688800024" target="_blank" class="secondary-btn">Consult on WhatsApp</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center">
+                      <a href="https://autocare24.in/contact" target="_blank" class="primary-btn">Get Custom Quote</a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="footer">
+                AutoCare24 Detailing Studio<br>
+                SF 90/1, D.NO19, Vinayagar Temple Street, Swarnapuri, Salem West, Salem - 636016<br>
+                Phone: <a href="tel:+917688800024">+91 76888 00024</a> |
+                Email: <a href="mailto:autocare24studio@gmail.com">autocare24studio@gmail.com</a>
+                <div style="margin-top:8px;">
+                  <a href="https://autocare24.in">Home</a> |
+                  <a href="https://autocare24.in/services">Services</a> |
+                  <a href="https://autocare24.in/gallery">Gallery</a> |
+                  <a href="https://autocare24.in/contact">Contact</a>
+                </div>
+                <div style="margin-top:10px;font-size:11px;line-height:1.8;color:#6f655b;">
+                  You are receiving this email because you visited the studio or requested service information.<br>
+                  &copy; 2026 AutoCare24. All rights reserved.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </center>
+</body>
+</html>

@@ -1,11 +1,13 @@
- import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+ import { useQuery, useMutation, useQueryClient, keepPreviousData } from "@tanstack/react-query";
  import { eventsApi, EventFilters, CreateEventData } from "@/lib/api";
  import { toast } from "sonner";
  
- export function useEvents(filters?: EventFilters) {
+ export function useEvents(filters?: EventFilters & { admin?: string; page?: number; limit?: number }) {
    return useQuery({
      queryKey: ["events", filters],
      queryFn: () => eventsApi.getAll(filters),
+     staleTime: 2 * 60 * 1000, // fresh for 2 minutes – avoids repeat fetches on navigations
+     placeholderData: keepPreviousData,
    });
  }
  

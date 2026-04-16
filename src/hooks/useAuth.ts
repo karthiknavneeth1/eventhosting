@@ -69,6 +69,7 @@
      isStudent: user?.role === "student",
      isEventAdmin: user?.role === "event_admin",
      isSuperAdmin: user?.role === "super_admin",
+     isCoordinator: user?.role === "coordinator",
      login,
      register,
      logout,

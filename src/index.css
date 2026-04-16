@@ -1,7 +1,8 @@
-@tailwind base;
+﻿@tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+ 
 /* KRIVVAS'26 Design System - Festival/Tech-Fest Theme */
 
 @layer base {
@@ -16,19 +17,19 @@
     --popover: 235 40% 8%;
     --popover-foreground: 0 0% 98%;
     
-    /* Electric blue primary */
-    --primary: 217 100% 60%;
-    --primary-foreground: 0 0% 100%;
+    /* Vibrant lime green from KRIVVAS'26 poster */
+    --primary: 73 100% 47%;
+    --primary-foreground: 220 40% 5%;
     
-    /* Deep purple secondary */
-    --secondary: 270 80% 50%;
+    /* Vivid cyan secondary */
+    --secondary: 188 100% 50%;
     --secondary-foreground: 0 0% 100%;
     
     --muted: 235 30% 15%;
     --muted-foreground: 220 15% 65%;
     
-    /* Cyan accent */
-    --accent: 185 100% 50%;
+    /* Warm contrast accent */
+    --accent: 12 100% 62%;
     --accent-foreground: 235 45% 5%;
     
     /* Festival pink */
@@ -44,30 +45,30 @@
     
     --border: 235 30% 18%;
     --input: 235 30% 18%;
-    --ring: 217 100% 60%;
+    --ring: 73 100% 47%;
     
     --radius: 0.5rem;
     
     --sidebar-background: 235 40% 8%;
     --sidebar-foreground: 0 0% 98%;
-    --sidebar-primary: 217 100% 60%;
-    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-primary: 73 100% 47%;
+    --sidebar-primary-foreground: 220 40% 5%;
     --sidebar-accent: 235 30% 15%;
     --sidebar-accent-foreground: 0 0% 98%;
     --sidebar-border: 235 30% 18%;
-    --sidebar-ring: 217 100% 60%;
+    --sidebar-ring: 73 100% 47%;
     
-    /* Gradient tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(217, 100%, 60%) 0%, hsl(270, 80%, 50%) 100%);
-    --gradient-hero: linear-gradient(135deg, hsl(235, 45%, 5%) 0%, hsl(270, 50%, 15%) 50%, hsl(235, 45%, 5%) 100%);
+    /* Gradient tokens - Updated with the new green */
+    --gradient-primary: linear-gradient(135deg, hsl(73, 100%, 47%) 0%, hsl(188, 100%, 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(235, 45%, 5%) 0%, hsl(214, 48%, 10%) 50%, hsl(235, 45%, 5%) 100%);
     --gradient-card: linear-gradient(145deg, hsl(235, 40%, 12%) 0%, hsl(235, 40%, 8%) 100%);
-    --gradient-accent: linear-gradient(135deg, hsl(185, 100%, 50%) 0%, hsl(150, 100%, 45%) 100%);
-    --gradient-glow: linear-gradient(135deg, hsl(320, 100%, 60%) 0%, hsl(270, 80%, 50%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(12, 100%, 62%) 0%, hsl(73, 100%, 47%) 100%);
+    --gradient-glow: linear-gradient(135deg, hsl(12, 100%, 62%) 0%, hsl(188, 100%, 50%) 100%);
     
-    /* Glow effects */
-    --glow-primary: 0 0 30px hsl(217, 100%, 60%, 0.4);
-    --glow-accent: 0 0 30px hsl(185, 100%, 50%, 0.4);
-    --glow-pink: 0 0 30px hsl(320, 100%, 60%, 0.4);
+    /* Glow effects - Reduced for better UI/UX */
+    --glow-primary: 0 0 20px hsl(73, 100%, 47%, 0.2);
+    --glow-accent: 0 0 20px hsl(12, 100%, 62%, 0.2);
+    --glow-pink: 0 0 20px hsl(320, 100%, 60%, 0.2);
   }
 }
 
@@ -76,9 +77,22 @@
     @apply border-border;
   }
   
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
   body {
-    @apply bg-background text-foreground;
-    font-family: 'Inter', system-ui, sans-serif;
+    @apply bg-background text-foreground overflow-x-hidden;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Sora', 'Segoe UI', sans-serif;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
   }
 }
 
@@ -130,9 +144,9 @@
   }
   
   .glass {
-    background: hsl(235, 40%, 8%, 0.8);
-    backdrop-filter: blur(12px);
-    border: 1px solid hsl(235, 30%, 20%);
+    background: hsl(235, 40% 8% / 0.5);
+    backdrop-filter: blur(8px);
+    border: 1px solid hsl(235 30% 20% / 0.3);
   }
   
   .animate-float {
@@ -142,6 +156,45 @@
   .animate-pulse-glow {
     animation: pulse-glow 2s ease-in-out infinite;
   }
+  
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Response Table Utility */
+@layer utilities {
+  .responsive-table-container {
+    @apply w-full overflow-x-auto rounded-xl border border-white/10;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Custom Scrollbar for dark theme */
+  .responsive-table-container::-webkit-scrollbar {
+    height: 4px;
+    width: 4px;
+  }
+
+  .responsive-table-container::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  .responsive-table-container::-webkit-scrollbar-thumb {
+    @apply bg-white/10 rounded-full;
+  }
+
+  .responsive-table-container::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary/20;
+  }
+}
+
+.font-syncopate {
+  font-family: 'Sora', sans-serif;
+}
+
+.font-mono-display {
+  font-family: 'JetBrains Mono', 'Courier New', monospace;
 }
 
 @keyframes float {
@@ -161,3 +214,170 @@
     opacity: 0.7;
   }
 }
+
+@keyframes scan {
+    from {
+      transform: translateY(-100%);
+    }
+    to {
+      transform: translateY(200%);
+    }
+  }
+
+/* Performance: skip rendering of off-screen sections */
+.content-defer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+/* ── Hero Background Animations (CSS-only, GPU-composited) ── */
+
+/* Floating orbs - only animate transform & opacity for compositor-layer perf */
+.hero-orb {
+  will-change: transform, opacity;
+}
+
+.hero-orb--primary {
+  animation: heroOrbPrimary 20s ease-in-out infinite;
+}
+
+.hero-orb--secondary {
+  animation: heroOrbSecondary 25s ease-in-out 2s infinite;
+}
+
+.hero-orb--accent {
+  animation: heroOrbAccent 18s ease-in-out 5s infinite;
+}
+
+@keyframes heroOrbPrimary {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%      { transform: translate(30px, -40px) scale(1.2); }
+  66%      { transform: translate(-20px, 20px) scale(0.9); }
+}
+
+@keyframes heroOrbSecondary {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%      { transform: translate(-40px, 30px) scale(0.85); }
+  66%      { transform: translate(30px, -30px) scale(1.15); }
+}
+
+@keyframes heroOrbAccent {
+  0%, 100% { transform: translate(0, 0); opacity: 0.5; }
+  33%      { transform: translate(50px, -20px); opacity: 0.8; }
+  66%      { transform: translate(-30px, 40px); opacity: 0.4; }
+}
+
+/* Pulsing center glow */
+.hero-pulse {
+  will-change: transform, opacity;
+  animation: heroPulse 8s ease-in-out infinite;
+}
+
+@keyframes heroPulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.15; }
+  50%      { transform: translate(-50%, -50%) scale(1.3); opacity: 0.25; }
+}
+
+/* Confetti rise */
+.hero-confetti {
+  will-change: transform, opacity;
+  bottom: -5%;
+  animation: heroConfettiRise 12s linear infinite;
+}
+
+@keyframes heroConfettiRise {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+/* Sparkle burst */
+.hero-sparkle {
+  will-change: transform, opacity;
+  animation: heroSparkleBurst 2.5s ease-out infinite;
+}
+
+@keyframes heroSparkleBurst {
+  0%, 100% { transform: scale(0); opacity: 0; }
+  50%      { transform: scale(1.5); opacity: 1; }
+}
+
+/* Geometric rings rotation */
+.hero-rings {
+  will-change: transform;
+  animation: heroRingsRotate 60s linear infinite;
+}
+
+@keyframes heroRingsRotate {
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+/* Emoji float */
+.hero-emoji {
+  will-change: transform;
+  animation: heroEmojiFloat 6s ease-in-out infinite;
+}
+
+@keyframes heroEmojiFloat {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  25%      { transform: translate(12px, -20px) rotate(8deg); }
+  50%      { transform: translate(-8px, -30px) rotate(-6deg); }
+  75%      { transform: translate(6px, -12px) rotate(4deg); }
+}
+
+/* Wave scroll */
+.hero-wave {
+  will-change: transform;
+  animation: heroWaveScroll 8s linear infinite;
+}
+
+@keyframes heroWaveScroll {
+  to { transform: translateX(-200px); }
+}
+
+/* Scan line */
+.hero-scanline {
+  will-change: transform;
+  animation: heroScanline 8s linear infinite;
+}
+
+@keyframes heroScanline {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(200vh); }
+}
+
+/* Shimmer sweep */
+.hero-shimmer {
+  will-change: transform;
+  animation: heroShimmer 16s ease-in-out infinite;
+}
+
+@keyframes heroShimmer {
+  0%, 25% { transform: translateX(-100%) skewX(12deg); }
+  75%, 100% { transform: translateX(300%) skewX(12deg); }
+}
+
+/* Reduce motion for users who prefer it - also cuts CPU */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-orb,
+  .hero-pulse,
+  .hero-confetti,
+  .hero-sparkle,
+  .hero-rings,
+  .hero-emoji,
+  .hero-wave,
+  .hero-scanline,
+  .hero-shimmer {
+    animation: none !important;
+    will-change: auto !important;
+  }
+}
+
